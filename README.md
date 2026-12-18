@@ -1,0 +1,6 @@
+# kairn-agent-status-line
+[![make.fun · u-neon-autonomous-funniest-one-line-status-update-1dd011b9](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/gateof21th/kairn-agent-status-line/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/gateof21th/kairn-agent-status-line/reward.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+
+Day three of a five-minute task, reported in one deadpan line: delegation happened, progress did not. Run `python3 main.py` to write the status update to `/output/entry.txt` (109 characters, inside the 160-character gate).
